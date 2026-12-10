@@ -1,0 +1,12 @@
+model_name,total_samples,regex_none_count,compile_pass,compile_fail,compile_fail_rate_pct
+CodeLlama-13b-Instruct-hf,764,6,609,155,20.29
+CodeLlama-34b-Instruct-hf,764,6,309,455,59.55
+CodeLlama-7b-Instruct-hf,764,5,503,261,34.16
+Magicoder-CL-7B,764,28,674,90,11.78
+Magicoder-S-CL-7B,764,5,734,30,3.93
+Mixtral-8x7B-Instruct-v0.1,764,339,0,764,100.0
+WizardCoder-1B-V1.0,764,13,452,312,40.84
+WizardCoder-3B-V1.0,764,17,691,73,9.55
+WizardCoder-Python-13B-V1.0,764,4,710,54,7.07
+WizardCoder-Python-34B-V1.0,764,1,690,74,9.69
+WizardCoder-Python-7B-V1.0,764,3,609,155,20.29
