@@ -8,6 +8,8 @@ A focused replication and construct-validity audit of the **CRE (Controlled Prom
 2. **Manual Audit (`N = 100` Stratified Sample):** **25% (`25 / 100`)** of sampled failures are **Type B (Format/Extraction Artifacts)** rather than broken code (`Type A: 75%`), driven by `[/INST]` prompt-template leakage (`10`), missing closing ```` ``` ```` fences (`8`), and prose + extra opening fences (`7`).
 3. **Flexible Extraction Recovery (`19.89%`):** Applying a line-level code-vs-prose scoring heuristic to `new_tokens_from_inference_output` recovers **482 / 2,423** failed samples—including **440 / 764 (`57.59%`)** for Mixtral—lowering the overall compile failure rate from **28.83% to 23.10%**. Moreover, **245 / 427 (`57.4%`)** of the `Regex returned None` cases compile cleanly when extracted without requiring a closing fence.
 
+   The flexible extraction method adapts the line-level code-vs-prose heuristic described in **_CodeTransBenchmark: Evaluating LLM-based Code Translation and Repair Across Programming Languages_** by Vera Kowalczuk, Oliver Weißl, Severin Kacianka, and Andrea Stocco.
+
 ![CRE Baseline vs Flexible Extraction Failure Rate](figures/cre_vs_flexible_fail_rate.png)
 
 ## Summary Results (Python Target, `N = 764` per Model)
